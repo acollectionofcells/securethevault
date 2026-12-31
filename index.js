@@ -12,8 +12,8 @@ console.log(message);
 const codeA = code1 + "-" + code2 + "-" + code3;
 console.log(codeA);
 
-const codeb = '${}'
+const codeb = "${}";
 
 console.log(
-    `Hello. The Vault has been secured. The combination is:` + `${code1} + ${code2}`+ ${code3}`
-  );
+  `The Vault has been secured. The combination is: ${code1} + ${code2}+ ${code3}`
+);
